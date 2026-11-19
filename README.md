@@ -3,6 +3,7 @@
 This repository contains the official PyTorch implementation of our paper:
 
 [IROS 2024] PP-TIL: Personalized Planning for Autonomous Driving with Instance-based Transfer Imitation Learning [[arxiv](https://arxiv.org/pdf/2407.18569)]
+
 [IEEE TVT 2026] SPP: Safety-Enhanced Personalized Planning for Autonomous Driving [[link](https://ieeexplore.ieee.org/abstract/document/11719014)]
 
 ### News
