@@ -1,12 +1,15 @@
-## PP-TIL
+## PP-TIL and SPP
 
 This repository contains the official PyTorch implementation of our paper:
 
 [IROS 2024] PP-TIL: Personalized Planning for Autonomous Driving with Instance-based Transfer Imitation Learning [[arxiv](https://arxiv.org/pdf/2407.18569)]
+[IEEE TVT 2026] SPP: Safety-Enhanced Personalized Planning for Autonomous Driving [[link](https://ieeexplore.ieee.org/abstract/document/11719014)]
 
 ### News
+- **[19/11/2026]**: [PSP](https://ieeexplore.ieee.org/abstract/document/11719014) is accepted by IEEE-TVT 2026🎉!
 
 - **[20/08/2024]**: Our code is released!
+ 
 - **[04/08/2024]**: We release the PP-TIL paper on [arxiv](https://arxiv.org/pdf/2407.18569)!
 
 - **[30/06/2024]**: PP-TIL is accepted by IROS 2024🎉!
@@ -27,7 +30,7 @@ If you have any questions or suggestions about this repo, please feel free to co
 
 ### Citation
 
-If you find PP-TIL useful in your research or applications, please consider giving us a star 🌟 and citing it by the following BibTeX entry.
+If you find PP-TIL or SPP useful in your research or applications, please consider giving us a star 🌟 and citing it by the following BibTeX entry.
 
 ```BibTeX
 @inproceedings{lin2024pp,
@@ -37,6 +40,14 @@ If you find PP-TIL useful in your research or applications, please consider givi
   pages={5136--5143},
   year={2024},
   organization={IEEE}
+}
+
+@article{he2026spp,
+  title={SPP: Safety-Enhanced Personalized Planning for Autonomous Driving},
+  author={He, Ying and Lin, Fangze and Yu, F Richard and Zhou, Guang},
+  journal={IEEE Transactions on Vehicular Technology},
+  year={2026},
+  publisher={IEEE}
 }
 ```
 
